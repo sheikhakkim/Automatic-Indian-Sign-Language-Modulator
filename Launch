@@ -1,0 +1,16 @@
+{
+  "configurations": [
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "name": "Launch main1.py",
+      "program": "${workspaceFolder}/main1.py"
+    },
+    {
+      "type": "debugpy",
+      "request": "launch",
+      "name": "Launch main2.py",
+      "program": "${workspaceFolder}/main2.py"
+    }
+  ]
+}
